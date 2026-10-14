@@ -2,6 +2,7 @@
 
 Enchantment names in the villager trade screen, without hovering over every book.
 
+- [Download releases](Downloads)
 - [Installation and troubleshooting](Installation)
 - [Resource-pack guide](Resource-Packs)
 - [Compatibility verification](Compatibility-Verification)

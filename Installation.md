@@ -2,7 +2,7 @@
 
 Choose the Hovern't JAR matching **both your Minecraft version and loader**, then place it in your client's `mods` folder. Install one Hovern't JAR and restart Minecraft.
 
-The [Build workflow](https://github.com/TAS-69/Hovern-t/actions/workflows/build.yml) provides artifacts for successful builds. Choose the artifact for your Minecraft version, extract it, and select the appropriate loader's JAR. [Build from source](Development) if you prefer.
+Get the published Minecraft 1.20.1 packages from [Downloads](Downloads). The [Build workflow](https://github.com/TAS-69/Hovern-t/actions/workflows/build.yml) also provides development artifacts for successful builds. Choose the artifact for your Minecraft version, extract it, and select the appropriate loader's JAR. [Build from source](Development) if you prefer.
 
 The mod runs entirely on the client. Servers do not need to install it. Other players can use the same server without Hovern't.
 

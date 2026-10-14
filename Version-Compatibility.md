@@ -2,9 +2,11 @@
 
 **Verified on 2026-10-14 for Hovern't 1.2.0: 46/46 builds and real development-client profiles passed, with 3,171 client assertions.**
 
-The source covers all 23 stable Minecraft versions from 1.20.1 through 26.3. Each loader and game version has its own JAR. I keep 1.20.1 as the primary target.
+The 1.2.0 release covers all 23 stable Minecraft versions from 1.20.1 through 26.3. Each loader and game version has its own JAR. I keep 1.20.1 as the primary target.
 
 The [machine-readable evidence](https://github.com/TAS-69/Hovern-t/blob/main/tests/versions/evidence.json) records package hashes, screenshot hashes, the controlled offers, exact loaders, and assertion counts.
+
+The release source also passed all 46 build and package-verification jobs in the [GitHub build matrix](https://github.com/TAS-69/Hovern-t/actions/runs/38556315554).
 
 | Minecraft | Java | Fabric Loader | NeoForge | Client checks |
 | --- | ---: | --- | --- | --- |
@@ -56,7 +58,7 @@ Third-party mod coverage is scoped to 1.20.1. The broader version matrix checks 
 
 ## Downloads and reproduction
 
-Published 1.0.0 and 1.1.0 packages target Minecraft 1.20.1. The 1.2.0 packages are available from successful [Build workflow runs](https://github.com/TAS-69/Hovern-t/actions/workflows/build.yml), or through [source builds](Development). Choose the artifact for both your game version and loader.
+All 46 packages are available in the [1.2.0 release](https://github.com/TAS-69/Hovern-t/releases/tag/v1.2.0), with direct links in [Downloads](Downloads). Choose the JAR for both your game version and loader. Published 1.0.0 and 1.1.0 packages remain available for Minecraft 1.20.1. Development artifacts are available from successful [Build workflow runs](https://github.com/TAS-69/Hovern-t/actions/workflows/build.yml), or through [source builds](Development).
 
 See the [development guide](Development) for client, resource-pack, package, and third-party mod verification commands.
 

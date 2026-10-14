@@ -2,18 +2,20 @@
 
 Choose the Hovern't JAR matching **both your Minecraft version and loader**, then place it in your client's `mods` folder. Install one Hovern't JAR and restart Minecraft.
 
-Get the published Minecraft 1.20.1 packages from [Downloads](Downloads). The [Build workflow](https://github.com/TAS-69/Hovern-t/actions/workflows/build.yml) also provides development artifacts for successful builds. Choose the artifact for your Minecraft version, extract it, and select the appropriate loader's JAR. [Build from source](Development) if you prefer.
+Get the published Minecraft 1.20.1 packages from [Downloads](Downloads). The [Build workflow](https://github.com/TAS-69/Hovern-t/actions/workflows/build.yml) also provides 1.2.0 development artifacts for successful builds. Choose the artifact matching both your Minecraft version and loader, then extract its JAR. [Build from source](Development) if you prefer.
 
 The mod runs entirely on the client. Servers do not need to install it. Other players can use the same server without Hovern't.
 
 ## Supported versions
 
-| Minecraft | Fabric | NeoForge | Status |
-| --- | --- | --- | --- |
-| 1.20.1 | Loader 0.19.5 or newer | Legacy NeoForge 47.1.106 | Primary target; client verification completed |
-| 26.3 | Loader 0.19.5 or newer | NeoForge 26.3.0.76 or newer | Experimental; builds and data checks completed, client validation pending |
+| Minecraft | Java | Availability |
+| --- | --- | --- |
+| 1.20.1 | 17 | Published 1.0.0 and 1.1.0; also included in 1.2.0 |
+| 1.20.2, 1.20.3, 1.20.4 | 17 | 1.2.0 development packages |
+| 1.20.5, 1.20.6, 1.21 through 1.21.11 | 21 | 1.2.0 development packages |
+| 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | 25 | 1.2.0 development packages |
 
-Intermediate Minecraft versions do not have builds yet. Each JAR targets one specific Minecraft version.
+Each version has separate Fabric and NeoForge JARs. Fabric requires Loader 0.19.5 or newer. See [Minecraft version verification](Version-Compatibility) for the exact NeoForge builds tested, including versions whose upstream loader is a beta release.
 
 Hovern't embeds the small Fabric API modules needed to load its resources. A separate Fabric API installation is not required for Hovern't itself. Other mods may still require it.
 

@@ -57,7 +57,7 @@ The development loader remaps published mod binaries for the client environment.
 
 The 1.20.1 vanilla fixture passed on both loaders, including scrolling, toggle hitboxes, the centered connected frame, and the automatic and dedicated resource-pack texture paths. The shared data suite has 19 checks for enchantment reading, missing registry data, multiple enchantments, live item changes, text motion, and layout.
 
-Both 26.3 ports compile. Their component-reader suite has 8 checks. **26.3 has not yet completed in-game client or third-party enchantment-mod verification.** Intermediate Minecraft versions do not have builds yet.
+The 1.2.0 version checks cover 23 Minecraft versions on both loaders, including 26.3. See [Minecraft version verification](Version-Compatibility) for their separate client and resource-pack results. The 14 third-party enchantment mods listed here were tested on **1.20.1**; these results do not imply that their releases for other Minecraft versions were tested.
 
 Installable JARs are checked separately for metadata, the supplied icon, resource-loading dependencies, runtime mappings, and absence of test fixtures.
 

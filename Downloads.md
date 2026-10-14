@@ -4,7 +4,7 @@
 
 [Release notes](https://github.com/TAS-69/Hovern-t/releases/tag/v1.2.0) · [SHA-256 checksums](https://github.com/TAS-69/Hovern-t/releases/download/v1.2.0/SHA256SUMS.txt) · [Installation and troubleshooting](Installation)
 
-| Minecraft | Fabric 1.2.0 | NeoForge 1.2.0 |
+| Minecraft | Fabric | NeoForge |
 | --- | --- | --- |
 | 1.20.1 | [Download Fabric](https://github.com/TAS-69/Hovern-t/releases/download/v1.2.0/hovernt-fabric-1.20.1-1.2.0.jar) | [Download NeoForge](https://github.com/TAS-69/Hovern-t/releases/download/v1.2.0/hovernt-neoforge-1.20.1-1.2.0.jar) |
 | 1.20.2 | [Download Fabric](https://github.com/TAS-69/Hovern-t/releases/download/v1.2.0/hovernt-fabric-1.20.2-1.2.0.jar) | [Download NeoForge](https://github.com/TAS-69/Hovern-t/releases/download/v1.2.0/hovernt-neoforge-1.20.2-1.2.0.jar) |
